@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Employee Form</title>
+</head>
+<body>
+
+<h1>Employee Information</h1>
+
+<form action="/saveEmployee" method="post">
+
+    Name:
+    <input type="text" name="name">
+
+    <br><br>
+
+    ID:
+    <input type="number" name="id">
+
+    <br><br>
+
+    Salary:
+    <input type="number" name="salary">
+
+    <br><br>
+
+    <input type="submit" value="Submit">
+
+</form>
+
+</body>
+</html>

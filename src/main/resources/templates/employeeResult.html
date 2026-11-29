@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Employee Result</title>
+</head>
+<body>
+
+<h1>Employee Information</h1>
+
+<p>Name: <span th:text="${employee.name}"></span></p>
+
+<p>ID: <span th:text="${employee.id}"></span></p>
+
+<p>Salary: <span th:text="${employee.salary}"></span></p>
+
+<p>Bonus Eligible:
+    <span th:text="${bonusEligible ? 'Yes' : 'No'}"></span>
+</p>
+<a href="/allEmployees">Show All Employees</a>
+<a href="/employee">
+    <button type="button">Back</button>
+</a>
+</body>
+</html>
